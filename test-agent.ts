@@ -11,8 +11,8 @@ async function main() {
     console.log('Starting Playwright UI test script for Facebook...');
 
     // ضع بيانات الدخول هنا
-    const email = 'almesbahidev58@gmail.com';
-    const password = 'M*NjT9Nh6nL++K-';
+    const email = 'almesbahi****@gmail.com';
+    const password = '****';
 
     if (!email || !password) {
         console.error('Error: Email or Password is missing.');
